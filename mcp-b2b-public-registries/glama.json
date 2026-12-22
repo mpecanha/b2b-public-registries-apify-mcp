@@ -1,0 +1,8 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": [
+    "mpecanha"
+  ],
+  "name": "mcp-b2b-public-registries",
+  "description": "Official US & Brazil government B2B lead registries MCP server (licensed childcare centers, HVAC/home contractors, CMS NPI dental/massage clinics, and Brazil Receita Federal CNPJ/CNAE)."
+}

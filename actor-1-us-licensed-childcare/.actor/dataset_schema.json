@@ -1,0 +1,29 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Normalized Childcare B2B Leads",
+      "transformation": {
+        "fields": [
+          "state",
+          "facility_name",
+          "contact_name",
+          "email",
+          "phone",
+          "city",
+          "zip_code",
+          "licensed_capacity",
+          "operating_hours",
+          "program_type",
+          "after_hours_ai_fit_score",
+          "license_id"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {}
+      }
+    }
+  }
+}

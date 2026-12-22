@@ -1,0 +1,9 @@
+{
+  "actorSpecification": 1,
+  "name": "us-licensed-contractors-b2b-leads",
+  "title": "US Licensed Home-Service Contractors B2B Leads (HVAC, Plumbing, Roofing, General)",
+  "description": "Extract active & newly licensed home-service contractors from official state & city licensing APIs (WA L&I, TX TDLR, NYC DCWP, OR BCD). Normalized phone, address, license number, specialty, issue/expiration dates & AI-agency fit score. Zero proxy cost.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "input": "./input_schema.json"
+}

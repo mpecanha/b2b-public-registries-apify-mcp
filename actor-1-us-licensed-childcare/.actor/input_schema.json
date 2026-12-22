@@ -1,0 +1,43 @@
+{
+  "title": "US Licensed Childcare & Preschool B2B Leads Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "states": {
+      "title": "States to Extract",
+      "type": "array",
+      "description": "Select one or more supported US states (official state open-data licensing registries): NY, TX, PA, NJ, WA, CO, DE.",
+      "editor": "stringList",
+      "default": ["NY", "PA", "WA", "NJ", "TX"]
+    },
+    "city": {
+      "title": "City Filter (Optional)",
+      "type": "string",
+      "description": "Case-insensitive city substring filter (e.g. 'Brooklyn', 'Houston', 'Seattle'). Leave blank for statewide.",
+      "editor": "textfield",
+      "default": ""
+    },
+    "minCapacity": {
+      "title": "Minimum Licensed Child Capacity",
+      "type": "integer",
+      "description": "Filter out tiny home providers by requiring a minimum licensed capacity (e.g. 25 for commercial preschool centers).",
+      "default": 20,
+      "minimum": 0
+    },
+    "requireDirectContact": {
+      "title": "Require Phone or Email",
+      "type": "boolean",
+      "description": "Only output records that include a non-empty phone number or direct email address.",
+      "default": true
+    },
+    "maxItemsPerState": {
+      "title": "Max Leads Per State",
+      "type": "integer",
+      "description": "Cap leads returned per selected state (up to 5000 per state per run).",
+      "default": 100,
+      "minimum": 1,
+      "maximum": 5000
+    }
+  },
+  "required": ["states"]
+}

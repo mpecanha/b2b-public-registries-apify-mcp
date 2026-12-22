@@ -1,0 +1,14 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      proApiKey:
+        type: string
+        description: Optional Pro API key for uncapped >15-row bulk exports
+  commandFunction: |-
+    (config) => ({
+      command: 'python3',
+      args: ['server.py'],
+      env: config.proApiKey ? { B2B_REGISTRIES_PRO_KEY: config.proApiKey } : {}
+    })

@@ -1,0 +1,77 @@
+[
+  {
+    "cnpj": "00000000000191",
+    "legal_name_razao_social": "BANCO DO BRASIL SA",
+    "trade_name_fantasia": "DIRECAO GERAL",
+    "registration_status": "ATIVA",
+    "primary_cnae_code": "6422100",
+    "primary_cnae_description": "Bancos múltiplos, com carteira comercial",
+    "is_mei": false,
+    "is_simples_nacional": false,
+    "share_capital_brl": 120000000000,
+    "phone_1": "6134939002",
+    "email": "",
+    "city": "BRASILIA",
+    "state_uf": "DF",
+    "zip_cep": "70040912",
+    "street_address": "SAUN QUADRA 5 BLOCO B TORRE I, II, III SN ASA NORTE",
+    "managing_partners_qsa": [
+      "ALAN CARLOS GUEDES DE OLIVEIRA (Diretor)",
+      "ALBERTO MARTINHAGO VIEIRA (Diretor)",
+      "ALEXANDRE BOCCHETTI NUNES (Diretor)",
+      "ANA CRISTINA ROSA GARCIA (Diretor)",
+      "ANELIZE LENZI RUAS DE ALMEIDA (Conselheiro de Administração)"
+    ],
+    "founded_date": "1966-08-01"
+  },
+  {
+    "cnpj": "33000167000101",
+    "legal_name_razao_social": "PETROLEO BRASILEIRO S A PETROBRAS",
+    "trade_name_fantasia": "PETROBRAS - EDISE",
+    "registration_status": "ATIVA",
+    "primary_cnae_code": "600001",
+    "primary_cnae_description": "Extração de petróleo e gás natural",
+    "is_mei": false,
+    "is_simples_nacional": false,
+    "share_capital_brl": 205431960000,
+    "phone_1": "2121660000",
+    "email": "",
+    "city": "RIO DE JANEIRO",
+    "state_uf": "RJ",
+    "zip_cep": "20031170",
+    "street_address": "REPUBLICA DO CHILE 65 CENTRO",
+    "managing_partners_qsa": [
+      "ANGELICA GARCIA COBAS LAUREANO (Diretor)",
+      "CLARICE COPPETTI (Diretor)",
+      "FERNANDO SABBI MELGAREJO (Diretor)",
+      "MAGDA MARIA DE REGINA CHAMBRIARD (Presidente)",
+      "RENATA FARIA RODRIGUES BARUZZI LOPES (Diretor)"
+    ],
+    "founded_date": "1966-09-28"
+  },
+  {
+    "cnpj": "60746948000112",
+    "legal_name_razao_social": "BANCO BRADESCO S.A.",
+    "trade_name_fantasia": "BRADESCO EST UNIF",
+    "registration_status": "ATIVA",
+    "primary_cnae_code": "6422100",
+    "primary_cnae_description": "Bancos múltiplos, com carteira comercial",
+    "is_mei": false,
+    "is_simples_nacional": false,
+    "share_capital_brl": 93770000000,
+    "phone_1": "1136845122",
+    "email": "",
+    "city": "OSASCO",
+    "state_uf": "SP",
+    "zip_cep": "06029900",
+    "street_address": "CIDADE DE DEUS S/N VILA YARA",
+    "managing_partners_qsa": [
+      "AFRANIO CARLOS CAMARGO DANTZGER (Diretor)",
+      "ALESSANDRO ZAMPIERI (Diretor)",
+      "ALEX DE BRITO BONIFACIO (Diretor)",
+      "ALEXANDRE CESAR PINHEIRO QUERCIA (Diretor)",
+      "ALEXANDRE DA SILVA GLUHER (Conselheiro de Administração)"
+    ],
+    "founded_date": "1943-03-02"
+  }
+]

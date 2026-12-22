@@ -1,0 +1,36 @@
+{
+  "title": "US Clinic NPI Leads Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "specialty": {
+      "title": "Clinic / Provider Specialty",
+      "type": "string",
+      "editor": "textfield",
+      "default": "Dental"
+    },
+    "state": {
+      "title": "US State 2-Letter Code",
+      "type": "string",
+      "editor": "textfield",
+      "default": "NY"
+    },
+    "city": {
+      "title": "City (Optional)",
+      "type": "string",
+      "editor": "textfield",
+      "default": "BROOKLYN"
+    },
+    "maxItems": {
+      "title": "Max Clinic Leads",
+      "type": "integer",
+      "default": 100,
+      "minimum": 1,
+      "maximum": 1200
+    }
+  },
+  "required": [
+    "specialty",
+    "state"
+  ]
+}

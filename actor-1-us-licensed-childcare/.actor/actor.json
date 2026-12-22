@@ -1,0 +1,12 @@
+{
+  "actorSpecification": 1,
+  "name": "us-licensed-childcare-b2b-leads",
+  "title": "US Licensed Childcare & Preschool B2B Leads (7 States Official Data)",
+  "description": "Extract verified, government-licensed childcare centers, preschools, and daycares across NY, TX, PA, NJ, WA, CO, and DE directly from official state licensing APIs. Normalized B2B schema with phone numbers, director emails (PA/WA), licensed capacities, operating hours, and after-hours AI receptionist fit score. Zero proxies needed.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "input": "./input_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}

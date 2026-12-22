@@ -1,0 +1,9 @@
+{
+  "actorSpecification": 1,
+  "name": "us-dental-wellness-clinic-npi-leads",
+  "title": "US Dental, Chiropractic, MedSpa & Massage Clinic B2B Leads (Official CMS NPI API)",
+  "description": "Extract verified US dental practices, chiropractors, massage therapists, physical therapy, and behavioral health clinics with Authorized Official (Owner/Director) name, title, direct practice phone, and address from the official CMS NPPES v2.1 API. Zero proxies needed.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "input": "./input_schema.json"
+}
