@@ -1,0 +1,12 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "US Licensed Contractors B2B Leads Dataset",
+  "description": "Normalized licensed contractor leads from official WA, NYC, TX, and OR registries",
+  "properties": {
+    "leads": {
+      "type": "string",
+      "title": "B2B Leads Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

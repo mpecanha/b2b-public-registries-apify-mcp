@@ -1,0 +1,12 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Brazil CNPJ & CNAE B2B Enricher Dataset",
+  "description": "Normalized Brazilian company records from Receita Federal open CNPJ APIs",
+  "properties": {
+    "leads": {
+      "type": "string",
+      "title": "B2B Leads Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

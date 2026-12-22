@@ -1,0 +1,12 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "US Licensed Childcare B2B Leads Dataset",
+  "description": "Normalized leads from official US state childcare licensing registries",
+  "properties": {
+    "leads": {
+      "type": "string",
+      "title": "B2B Leads Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

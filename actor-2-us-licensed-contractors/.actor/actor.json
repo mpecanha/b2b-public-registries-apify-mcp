@@ -5,5 +5,6 @@
   "description": "Extract active & newly licensed home-service contractors from official state & city licensing APIs (WA L&I, TX TDLR, NYC DCWP, OR BCD). Normalized phone, address, license number, specialty, issue/expiration dates & AI-agency fit score. Zero proxy cost.",
   "version": "1.0",
   "buildTag": "latest",
-  "input": "./input_schema.json"
+  "input": "./input_schema.json",
+  "output": "./output_schema.json"
 }

@@ -5,5 +5,6 @@
   "description": "Enrich lists of Brazilian CNPJs with official Receita Federal data via BrasilAPI: Raz\u00e3o Social, Nome Fantasia, active status, primary/secondary CNAEs, Simples Nacional / MEI status, QSA managing partners, phone, email, and address in English + Portuguese fields.",
   "version": "1.0",
   "buildTag": "latest",
-  "input": "./input_schema.json"
+  "input": "./input_schema.json",
+  "output": "./output_schema.json"
 }

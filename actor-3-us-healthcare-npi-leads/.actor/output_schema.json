@@ -1,0 +1,12 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "US Healthcare & Dental NPI Leads Dataset",
+  "description": "Normalized clinic and provider records from the federal CMS NPPES v2.1 API",
+  "properties": {
+    "leads": {
+      "type": "string",
+      "title": "B2B Leads Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
